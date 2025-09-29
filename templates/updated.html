@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<form action="" method="post">
+    {% csrf_token %}
+    <label>PLACE_NAME</label>
+    <input type="text" name="place_name"><br>
+    <label>DISTRICT</label>
+    <input type="text" name="district"><br>
+    <label>STATE</label>
+    <input type="text" name="state"><br>
+    <label>NATION</label>
+    <input type="text" name="nation"><br>
+    <label>WEATHER</label>
+    <input type="text" name="weather"><br>
+
+    <label>DESCRIPTION</label>
+    <input type="text" name="description"><br>
+    <input type="submit" value="submit">
+</form>
+
+</body>
+</html>

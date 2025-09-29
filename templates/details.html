@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{% for tourism in tourism %}
+{{tourism.place_name}}
+{{tourism.district}}
+{{tourism.state}}
+{{tourism.nation}}
+{{tourism.weather}}
+<img src="{{tourism.image}}">
+{{tourism.description}}
+{% endfor %}
+</body>
+</html>
